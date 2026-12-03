@@ -1,0 +1,383 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: white;
+}
+
+/* Menu superior */
+.menu {
+    background-color: #700900;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+.logo {
+    width: 130px;
+    height: auto;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 0 10px;
+}
+
+/* Conteúdo principal */
+main {
+    padding: 40px;
+    min-height: 550px;
+}
+
+h1 {
+    text-align: center;
+    border-bottom: 4px solid #700900;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    font-size: 32PX;
+}
+
+/* Organização dos textos e imagens */
+.conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 35px;
+}
+
+.texto {
+    width: 48%;
+}
+
+.texto p {
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+.conteudo img {
+    width: 45%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* QUADRADO DAS QUESTOES */
+.decoracao {
+    background-color: #dddddd;
+    width: 320px;
+    height: 150px;
+    padding: 10px;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
+.decoracao div {
+    background-color: #500600;
+    height: 18px;
+    margin: 8px;
+    border-radius: 10px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #700900;
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Adaptação para celular */
+@media (max-width: 600px) {
+
+    .menu {
+        flex-direction: column;
+    }
+
+    .menu a {
+        margin: 10px;
+        text-align: center;
+    }
+
+    .conteudo {
+        flex-direction: column;
+    }
+
+    .texto {
+        width: 100%;
+    }
+
+    .conteudo img {
+        width: 100%;
+        height: auto;
+    }
+
+    .decoracao {
+        width: 90%;
+        height: 120px;
+        box-sizing: border-box;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+}
+
+.rodape-duplo {
+    justify-content: space-between;
+}
+/* CSS DA REPUBLICA */
+
+.pagina-republica {
+    padding: 20px;
+}
+
+.pagina-republica h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+    border-bottom: 4px solid #5b1712;
+    width: 65%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.republica-principal {
+    display: flex;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.republica-principal img {
+    width: 40%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 30px;
+    margin-right: 15px;
+}
+
+.republica-principal .texto {
+    width: 60%;
+}
+
+.republica-principal p {
+    font-size: 22px;
+    text-align: justify;
+}
+
+.republica-inferior {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.republica-bloco {
+    display: flex;
+    align-items: center;
+    width: 48%;
+}
+
+.republica-bloco img {
+    width: 45%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 30px;
+    margin-right: 10px;
+}
+
+.republica-bloco .texto {
+    width: 55%;
+}
+
+.republica-bloco p {
+    font-size: 17px;
+    text-align: justify;
+}
+
+/* PARA CLL*/
+
+@media (max-width: 768px) {
+
+    .republica-principal {
+        flex-direction: column;
+    }
+
+    .republica-principal img {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .republica-principal .texto {
+        width: 100%;
+    }
+
+    .republica-inferior {
+        flex-direction: column;
+    }
+
+    .republica-bloco {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+}
+/* QUESTIONARIO */
+
+.pagina-questionario {
+    padding: 25px;
+}
+
+.pagina-questionario h1 {
+    text-align: center;
+    font-size: 32px;
+    border-bottom: 4px solid #5b1712;
+    width: 75%;
+    margin: 0 auto 20px auto;
+}
+
+.introducao-questionario {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.pergunta {
+    background-color: #f2e9e3;
+    border: 1px solid #8b4236;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.pergunta h3 {
+    color: #5b1712;
+    margin-bottom: 15px;
+}
+
+.pergunta label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.pergunta input {
+    margin-right: 8px;
+}
+
+.botoes-formulario {
+    text-align: center;
+    margin: 25px;
+}
+
+.botoes-formulario input {
+    background-color: #7b241c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.botoes-formulario input:hover {
+    background-color: #a34335;
+}
+/* Linha do tempo */
+
+.linha-do-tempo {
+    padding: 25px;
+}
+
+.linha-do-tempo h1 {
+    text-align: center;
+    color: #5b1712;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.introducao {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.evento {
+    background-color: #f2e9e3;
+    border-left: 6px solid #7b241c;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 900px;
+}
+
+.evento h2 {
+    color: #7b241c;
+    font-size: 23px;
+}
+
+.evento p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+/* Página da Monarquia */
+
+main h1 {
+    text-align: center;
+    color: #5b1712;
+    margin: 25px;
+}
+
+main section {
+    padding: 20px;
+    margin: 20px;
+}
+
+main section h2 {
+    color: #7b241c;
+    margin-bottom: 12px;
+}
+
+main section p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.conteudo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.conteudo img {
+    width: 45%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    margin: 15px;
+}
+
+.texto {
+    flex: 1;
+    padding: 15px;
+}
+
+@media screen and (max-width: 600px) {
+    .conteudo {
+        display: block;
+    }
+
+    .conteudo img {
+        width: 100%;
+        margin: 0;
+    }
+}
